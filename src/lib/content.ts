@@ -51,39 +51,39 @@ export const skillGroups: SkillGroup[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    company: "Mahmud Digital Solutions",
-    role: "Founder & Performance Marketing Specialist",
-    period: "2021–Now",
-    description:
-      "Planning, launching, and optimizing Meta Ads & Google Ads for 200+ international clients (US, UK, Australia) across HVAC, Med Spa, Roofing, E-commerce, and SaaS. Built full-funnel paid media strategies and GoHighLevel automation systems for 30+ active client accounts.",
-  },
-  {
     company: "Rain Assembly",
-    role: "Project Manager",
-    period: "Sept 2019–Now",
+    role: "Marketing Operations & Project Manager",
+    period: "Sep 2019–Present",
     description:
-      "Managing client projects in Oil & Gas and Renewable Energy for US-based clients. Led LinkedIn growth strategy and social media campaigns for international business accounts. Designed WordPress websites with Elementor Pro.",
+      "Manage digital & CRM operations across 30+ US client sub-accounts on GoHighLevel, build WordPress (Elementor Pro) sites, handle DNS/SSL/cPanel/Plesk & Microsoft 365 tenant migrations, and lead US-timezone client delivery.",
   },
   {
-    company: "Fiverr & Upwork",
-    role: "Freelance Digital Marketer & WordPress Designer",
-    period: "2019–Now",
+    company: "Mahmud Digital Solutions",
+    role: "Performance Marketing & Automation Specialist",
+    period: "Dec 2020–Present",
     description:
-      "Delivered Meta Ads, Google Ads, and social media campaigns for 50+ global clients across fashion, SaaS, beauty, and education. Built Elementor-based WordPress sites and Shopify stores with consistent 5-star reviews.",
+      "Deliver Meta Ads, Google Ads, LinkedIn Ads, GA4/GTM/CAPI tracking, Shopify/WordPress funnels, and GoHighLevel CRM automation integrated with Zapier, Make, and n8n.",
+  },
+  {
+    company: "Upwork & Fiverr",
+    role: "GoHighLevel, Shopify & Paid Ads Specialist",
+    period: "Aug 2019–Present",
+    description:
+      "200+ completed international projects (100% Upwork Job Success) covering Shopify store optimization, WordPress funnels, paid media, and B2B LinkedIn growth.",
   },
   {
     company: "BRAC — Skill Development Sector",
     role: "Associate Marketing Officer",
-    period: "Jan 2018–Sept 2019",
+    period: "Sep 2018–Sep 2019",
     description:
-      "Designed and executed community outreach and awareness campaigns for vocational training programs. Created marketing content for program promotion, social media, and trainee acquisition.",
+      "Executed regional outreach, promotional campaigns, and stakeholder coordination for national skill development programs.",
   },
   {
-    company: "Paragon Agro Ltd. · Akij Food · PRAN-RFL",
-    role: "Territory Sales Officer → Sales Officer → Sales Rep",
+    company: "Paragon Agro · Akij Food · PRAN-RFL",
+    role: "Earlier Career in B2B & Territory Sales",
     period: "2014–2018",
     description:
-      "Field sales, territory management, and customer acquisition across Narayanganj and Sonargaon regions. Built core skills in negotiation, client relationship management, and performance accountability.",
+      "Territory management, distributor relations, and customer acquisition across Narayanganj and Sonargaon regions.",
   },
 ];
 
@@ -99,34 +99,36 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
-    title: "Local Plumber Scaling",
-    industry: "Home Services",
-    tag: "GoHighLevel + Ads",
+    title: "MuthPump.com — Web & Microsoft 365 Migration",
+    industry: "USA B2B Industrial",
+    tag: "WordPress + M365 Ops",
+    image: "/MuthPump_WordPress_Portfolio.png",
+    challenge: "Outdated web presence and email locked in GoDaddy Outlook.",
+    solution:
+      "Built full Elementor Pro website & migrated to standalone Microsoft 365 tenant.",
+    result: "Modern US B2B site + zero-downtime M365 control",
+  },
+  {
+    title: "Meta Ads Creative A/B Testing",
+    industry: "E-Commerce & FMCG",
+    tag: "Meta Ads + Funnel",
+    image: "/FMCG_Campaign_Performance_Case_Study.png",
+    challenge: "Needed predictable inbound inquiries at minimal acquisition cost.",
+    solution:
+      "Structured 7 ad sets & A/B tested 29 creative hooks/video variations.",
+    result: "433 qualified conversations at $0.12 CPL",
+  },
+  {
+    title: "30+ GoHighLevel CRM & Shopify Systems",
+    industry: "Agencies & E-Commerce",
+    tag: "GHL + Shopify CRO",
     image:
       "https://vibe.filesafe.space/1775282727415477231/assets/45f4a7fe-389b-48b6-a585-6a8ef23430d5.jpg",
-    challenge: "Wasting hours on manual follow-ups and losing leads.",
-    solution: "GoHighLevel CRM Setup & Automation",
-    result: "3x lead increase in 60 days",
-  },
-  {
-    title: "Dental Clinic Patient Booking",
-    industry: "Healthcare",
-    tag: "CRM + Automation",
-    image:
-      "https://vibe.filesafe.space/1775282727415477231/assets/b944c982-6646-4bb3-b77e-5f29484a0840.jpg",
-    challenge: "High no-show rates and manual appointment reminders.",
-    solution: "AI Chatbot & Booking Funnel",
-    result: "Reduced no-shows by 45%",
-  },
-  {
-    title: "Real Estate Agency Growth",
-    industry: "Real Estate",
-    tag: "Funnel + Facebook Ads",
-    image:
-      "https://vibe.filesafe.space/1775282727415477231/assets/c6e0c532-b08f-4f76-b7da-7ed347885044.jpg",
-    challenge: "Inconsistent lead generation and poor tracking.",
-    solution: "Facebook Ads & Lead Gen Funnel",
-    result: "Generated 120+ qualified leads in month 1",
+    challenge:
+      "Fragmented lead follow-ups, tracking gaps, and low store conversion.",
+    solution:
+      "Deployed GHL pipelines, Zapier/n8n automations, CAPI tracking & Shopify CRO.",
+    result: "100% Upwork JSS & 5.0★ repeat client builds",
   },
 ];
 
@@ -140,23 +142,23 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "Mahmudul completely transformed our lead generation. The automation saved us countless hours and significantly boosted our conversion rate.",
-    name: "John Doe",
-    role: "CEO @ TechFlow",
-    initials: "JD",
+      "Mahmudul is a terrific freelancer! Because of his reliable and timely delivery month after month we are able to grow our business. Unlike others who ask WHY, Mahmudul always answers 'Why Not?'",
+    name: "Fred Nilson",
+    role: "Chief Commercial Officer, Rain Assembly (USA)",
+    initials: "FN",
   },
   {
     quote:
-      "The CRM setup was flawless. We saw a 3x increase in booked appointments within the first month. Highly recommended for any service business.",
-    name: "Sarah Smith",
-    role: "Founder @ GrowthGen",
-    initials: "SS",
+      "It was great working with Mahmudul. This must be the 3rd or 4th job he has completed for me and he always did a great job. He was very responsive.",
+    name: "Remzi",
+    role: "Repeat Shopify Client (Upwork 5.0★)",
+    initials: "RM",
   },
   {
     quote:
-      "Outstanding work! The custom funnels and Facebook ads strategy brought in high-quality leads consistently. Best investment for our agency.",
-    name: "Mike Johnson",
-    role: "Director @ ScaleUp",
-    initials: "MJ",
+      "It was the second time working with Mahmudul and it was a pleasure. Looking forward to continuing working with him in the future — 10/10.",
+    name: "Verified Upwork Client",
+    role: "Website Optimization Client (5.0★)",
+    initials: "UP",
   },
 ];

@@ -1,9 +1,12 @@
 const phrases = [
-  "Cleaning up the galaxy's digital footprint since 2805",
-  "Directive: turn leads into booked clients",
-  "CRM automation · full-funnel campaigns · measurable growth",
-  "200+ clients across the US · UK · Australia",
-  "One tidy system at a time",
+  "GoHighLevel CRM & Snapshots",
+  "Meta Ads & Server-Side CAPI",
+  "Google Ads & GA4 Attribution",
+  "Shopify Storefront & CRO",
+  "WordPress & Elementor Pro",
+  "Zapier · Make · n8n Automation",
+  "Microsoft 365 & Server Ops",
+  "US & UK Timezone Overlap Ready",
 ];
 
 export function QuoteMarquee() {

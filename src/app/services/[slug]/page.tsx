@@ -55,6 +55,7 @@ export default async function ServiceDetailPage({
   const Icon = service.icon;
   const serviceUrl = `${siteConfig.url}/services/${slug}`;
 
+  const numericPrice = service.startingPrice.replace(/[^0-9]/g, "");
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -66,11 +67,15 @@ export default async function ServiceDetailPage({
       url: siteConfig.url,
     },
     areaServed: ["United States", "United Kingdom", "Australia", "Worldwide"],
-    offers: {
-      "@type": "Offer",
-      price: service.startingPrice.replace(/[^0-9]/g, ""),
-      priceCurrency: "USD",
-    },
+    ...(numericPrice
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: numericPrice,
+            priceCurrency: "USD",
+          },
+        }
+      : {}),
   };
 
   const breadcrumbJsonLd = {
@@ -164,9 +169,9 @@ export default async function ServiceDetailPage({
                 <div className="flex justify-between items-start mb-8 pb-8 border-b border-[rgba(238,242,249,0.1)]">
                   <div>
                     <p className="text-sm font-bold text-[#5f6b8a] uppercase tracking-wider mb-2">
-                      Starting From
+                      Engagement / Rate
                     </p>
-                    <div className="text-5xl font-black text-[#eef2f9] font-display">
+                    <div className="text-4xl md:text-5xl font-black text-[#eef2f9] font-display">
                       {service.startingPrice}
                     </div>
                     <p className="text-sm text-[#9aa3b8] mt-2">
@@ -258,7 +263,7 @@ export default async function ServiceDetailPage({
                   How It Works
                 </div>
                 <h2 className="text-3xl md:text-5xl font-black mb-6 text-[#eef2f9] font-display">
-                  Our Process
+                  My Process
                 </h2>
                 <p className="text-[#9aa3b8] text-lg max-w-2xl mx-auto">
                   Transparent, structured, and deadline-driven from kickoff to

@@ -6,7 +6,7 @@ const steps = [
     step: "01",
     icon: Search,
     title: "Audit & Discovery",
-    desc: "We review your offer, current funnels, ad accounts, and follow-up process to find the leaks and map the fastest path to more booked calls.",
+    desc: "I review your offer, current funnels, ad accounts, and follow-up process to find the leaks and map the fastest path to more booked calls.",
   },
   {
     step: "02",
@@ -24,7 +24,7 @@ const steps = [
     step: "04",
     icon: TrendingUp,
     title: "Launch, Optimize & Scale",
-    desc: "We launch, monitor the numbers, kill what underperforms, and scale what works — then hand over a system your team can run.",
+    desc: "I launch, monitor the numbers, cut what underperforms, and scale what works — then hand over a system your team can run.",
   },
 ];
 

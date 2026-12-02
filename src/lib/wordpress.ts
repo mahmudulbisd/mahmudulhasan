@@ -356,7 +356,7 @@ export function getFallbackPortfolio(): PortfolioItem[] {
     content: "",
     date: new Date(Date.now() - i * 30 * 24 * 3600 * 1000).toISOString(),
     featuredImage: cs.image ? { url: cs.image, alt: cs.title } : undefined,
-    client: cs.industry === "Home Services" ? "Plumbing Co." : cs.industry === "Healthcare" ? "Dental Clinic" : "Real Estate Agency",
+    client: cs.industry,
     service: cs.tag,
     metrics: [
       { label: "Headline Result", value: cs.result.replace(/^(\d+[x%]?)\s+/, "$1 ") },

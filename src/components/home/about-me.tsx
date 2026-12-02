@@ -21,33 +21,35 @@ export function AboutMe() {
 
               <div className="space-y-5 text-muted leading-relaxed text-base md:text-lg">
                 <p>
-                  I&apos;m Mahmudul Hasan — a GoHighLevel CRM &amp; Automation
-                  specialist and performance marketer with 4+ years running
-                  paid media and automation systems for 200+ clients across the
-                  US, UK, and Australia.
+                  I&apos;m Mahmudul Hasan — a Marketing Operations &amp; Growth
+                  Specialist with 7+ years of experience managing GoHighLevel
+                  CRM automation (30+ systems), Meta &amp; Google Ads,
+                  GA4/GTM/CAPI tracking, and Shopify/WordPress funnels for 200+
+                  clients across the US, UK, and Australia.
                 </p>
                 <p>
-                  My background spans territory sales at FMCG companies,
-                  WordPress and Shopify builds, and founding{" "}
+                  My background spans territory sales, BRAC outreach,
+                  WordPress/Shopify builds, Microsoft 365 &amp; server
+                  operations, and leading{" "}
                   <span className="text-foreground font-semibold">
-                    Mahmud Digital Solutions
-                  </span>
-                  , where I plan, launch, and optimize full-funnel growth
-                  systems — ads, funnels, and CRM automation working as one
-                  machine.
+                    full-funnel growth systems
+                  </span>{" "}
+                  where paid traffic, web funnels, and CRM automation work as
+                  one reliable pipeline.
                 </p>
                 <p>
-                  My mission is simple: build marketing infrastructure that
+                  My focus is simple: build marketing infrastructure that
                   doesn&apos;t depend on manual follow-up or guesswork — so
-                  founders get a predictable pipeline and their time back.
+                  remote teams and founders get predictable revenue and clean
+                  attribution.
                 </p>
               </div>
 
               <div className="mt-8 flex items-center gap-3 text-sm text-foreground">
                 <BadgeCheck size={20} className="text-accent shrink-0" />
                 <span>
-                  Available for freelance projects &amp; fractional CRM
-                  management
+                  Available for remote roles, retainers &amp; focused growth
+                  sprints
                 </span>
               </div>
             </div>

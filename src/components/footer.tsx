@@ -37,6 +37,7 @@ export function Footer() {
     { name: "About", href: "/#about" },
     { name: "Services", href: "/services" },
     { name: "Portfolio", href: "/#portfolio" },
+    { name: "Engagement", href: "/#packages" },
     { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/#contact" },
   ];
@@ -59,9 +60,9 @@ export function Footer() {
               <WalleRobot className="w-full h-full animate-float-slow drop-shadow-[0_0_18px_rgba(56,189,248,0.25)]" />
             </div>
             <p className="text-sm leading-relaxed">
-              GoHighLevel CRM &amp; AI Automation Specialist helping service
-              businesses turn more leads into booked clients with clean systems
-              and performance marketing.
+              Marketing Operations &amp; Growth Specialist — GoHighLevel CRM,
+              Meta &amp; Google Ads, Shopify &amp; WordPress. Available for
+              remote teams and retainers.
             </p>
             <div className="flex flex-wrap gap-3">
               {siteConfig.socials.map((social) => {

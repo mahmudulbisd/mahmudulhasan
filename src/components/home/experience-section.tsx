@@ -15,8 +15,9 @@ export function ExperienceSection() {
               <span className="text-gradient">Scaling</span>
             </h2>
             <p className="text-muted font-normal max-w-2xl mx-auto">
-              From field sales to founding a performance marketing agency
-              serving 200+ international clients.
+              10+ years spanning territory sales and BRAC outreach to
+              full-funnel paid media, Shopify/WordPress, and US remote CRM
+              operations.
             </p>
           </div>
         </Reveal>

@@ -1,6 +1,7 @@
 import { ArrowRight, CalendarDays, Zap } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { BookingButton } from "@/components/booking-button";
+import { Typewriter } from "@/components/typewriter";
 import { WalleMascot } from "@/components/walle-mascot";
 import { PlantInBoot } from "@/components/plant-in-boot";
 import { TiltCard } from "@/components/tilt-card";
@@ -20,24 +21,27 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-accent" />
               </span>
-              <span>GoHighLevel CRM &amp; Automation Specialist</span>
+              <span>
+                Available for Remote Roles &amp; Growth Projects · US / UK / Global
+              </span>
             </div>
 
             <h1 className="text-[clamp(2.4rem,6vw,3.6rem)] font-extrabold text-foreground leading-[1.12] mb-6 tracking-tight font-display">
-              CRM Automation &amp; Paid Media That Turn Leads Into{" "}
-              <span className="text-gradient">Booked Clients</span>
+              Paid Traffic,
+              <br />
+              <span className="text-gradient">Web Funnels &amp;</span>
+              <br />
+              CRM Automation
             </h1>
 
-            <p className="text-base sm:text-lg md:text-xl text-muted mb-9 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              I build GoHighLevel systems and full-funnel campaigns for service
-              businesses — so every lead is followed up automatically and every
-              ad dollar is tracked back to revenue.
+            <p className="text-base sm:text-lg md:text-xl text-muted mb-9 max-w-xl mx-auto lg:mx-0 leading-relaxed min-h-[5.5rem]">
+              <Typewriter text="Marketing Operations & Growth Specialist · GoHighLevel CRM · Meta & Google Ads · Shopify & WordPress — 7+ years helping US, UK & global teams turn traffic into booked revenue." />
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
               <BookingButton className="w-full sm:w-auto rounded-xl font-semibold shadow-xl shadow-primary/25 transition-all hover:scale-[1.03] px-7 py-3.5 text-[15px] gap-2">
                 <CalendarDays size={18} />
-                Book a Free Strategy Call
+                Book a Free Call
               </BookingButton>
               <a
                 href="#portfolio"

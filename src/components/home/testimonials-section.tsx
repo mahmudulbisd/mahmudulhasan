@@ -12,11 +12,10 @@ export function TestimonialsSection() {
               Testimonials
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-foreground tracking-tight mb-4 font-display">
-              What Clients <span className="text-gradient">Say</span>
+              Client <span className="text-gradient">Feedback</span>
             </h2>
             <p className="text-muted max-w-2xl">
-              Service businesses that automated their follow-up and filled
-              their calendars.
+              Verified endorsements from long-term US and international partners.
             </p>
           </div>
         </Reveal>

@@ -30,7 +30,7 @@ export const services: Service[] = [
     icon: Workflow,
     description:
       "Professional GoHighLevel workspace built to sell - custom pipeline setup, automated workflows, and conversion elements all done correctly from the first day.",
-    startingPrice: "$997",
+    startingPrice: "From $250",
     deliveryTime: "7-14",
     heroFeatures: [
       "Custom Pipeline & Stages",
@@ -107,15 +107,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do I need a GoHighLevel subscription?",
-        a: "Yes, you will need your own GoHighLevel account. We can help you set it up if you don't have one.",
+        a: "Yes, you will need your own GoHighLevel account. I can help you set it up if you don't have one.",
       },
       {
         q: "Can you migrate my data from another CRM?",
-        a: "Yes, we handle data migration from ActiveCampaign, HubSpot, Pipedrive, and others.",
+        a: "Yes, I handle data migration from ActiveCampaign, HubSpot, Pipedrive, and others.",
       },
       {
         q: "Do you provide ongoing support?",
-        a: "We include 30 days of post-launch support. Ongoing maintenance packages are available.",
+        a: "I include 30 days of post-launch support, and flexible monthly retainers are available.",
       },
     ],
   },
@@ -126,7 +126,7 @@ export const services: Service[] = [
     icon: Bot,
     description:
       "Intelligent conversational agents that engage prospects 24/7, qualify leads, and book appointments directly to your calendar without human intervention.",
-    startingPrice: "$1,497",
+    startingPrice: "From $250",
     deliveryTime: "10-21",
     heroFeatures: [
       "Custom AI Knowledge Base",
@@ -203,15 +203,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "What AI models do you use?",
-        a: "We primarily build on OpenAI's GPT-4 and Anthropic's Claude, depending on the specific use case and required response speed.",
+        a: "I primarily build on OpenAI and Anthropic Claude, depending on the specific use case and required response speed.",
       },
       {
         q: "Will the bot sound like a robot?",
-        a: "No, we heavily prompt the AI to match your specific brand voice, tone, and personality.",
+        a: "No, I carefully prompt and tune the AI to match your specific brand voice, tone, and personality.",
       },
       {
         q: "Can it actually book meetings?",
-        a: "Yes, we integrate directly with Calendly, GoHighLevel, or other scheduling tools to book appointments natively in the chat.",
+        a: "Yes, I integrate directly with Calendly, GoHighLevel, or other scheduling tools to book appointments natively in the chat.",
       },
     ],
   },
@@ -221,8 +221,8 @@ export const services: Service[] = [
     category: "Conversion Design",
     icon: Rocket,
     description:
-      "Strategically designed sales funnels and opt-in pages optimized for maximum conversion rates. We build pages that turn clicks into clients.",
-    startingPrice: "$799",
+      "Strategically designed sales funnels and opt-in pages optimized for maximum conversion rates. I build pages that turn clicks into booked clients.",
+    startingPrice: "From $150",
     deliveryTime: "5-10",
     heroFeatures: [
       "High-Converting Copywriting",
@@ -299,15 +299,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do you write the copy?",
-        a: "Yes, direct response copywriting is included. We just need details about your offer and audience.",
+        a: "Yes, direct response copywriting is included. I just need details about your offer and audience.",
       },
       {
         q: "What platforms do you build on?",
-        a: "We specialize in GoHighLevel, WordPress, ClickFunnels, and custom React/Next.js builds.",
+        a: "I specialize in GoHighLevel, WordPress, ClickFunnels, and custom React/Next.js builds.",
       },
       {
         q: "Do you guarantee conversion rates?",
-        a: "While we use proven frameworks that typically convert well above industry averages, specific rates depend heavily on your traffic quality and offer.",
+        a: "While I use proven frameworks that typically convert well above industry averages, specific rates depend heavily on your traffic quality and offer.",
       },
     ],
   },
@@ -318,7 +318,7 @@ export const services: Service[] = [
     icon: Megaphone,
     description:
       "End-to-end ad campaigns and predictable client acquisition systems to generate qualified appointments on autopilot.",
-    startingPrice: "$1,500/mo",
+    startingPrice: "From $250",
     deliveryTime: "7",
     heroFeatures: [
       "Campaign Strategy & Setup",
@@ -395,15 +395,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Does the price include ad spend?",
-        a: "No, the starting price is our management fee. Ad spend is billed directly to your card by Meta.",
+        a: "No, the quoted rate is my management fee. Ad spend is billed directly to your card by Meta.",
       },
       {
         q: "What is the minimum recommended ad spend?",
-        a: "We recommend a minimum of $1,500 - $3,000/month in ad spend to gather enough data for optimization.",
+        a: "I recommend a minimum of $1,000 - $3,000/month in ad spend to gather enough data for optimization.",
       },
       {
         q: "Do you guarantee leads?",
-        a: "We guarantee the implementation of a proven system, but cannot guarantee specific lead costs as they vary by industry and offer.",
+        a: "I guarantee the implementation of a proven tracking and testing system, though specific lead costs vary by industry, creative, and offer.",
       },
     ],
   },
@@ -414,7 +414,7 @@ export const services: Service[] = [
     icon: ShoppingBag,
     description:
       "Professional e-commerce stores and custom websites. Fast, SEO-ready, and fully manageable platforms built for scale.",
-    startingPrice: "$1,997",
+    startingPrice: "From $250",
     deliveryTime: "14-30",
     heroFeatures: [
       "Premium Theme Customization",
@@ -495,11 +495,11 @@ export const services: Service[] = [
       },
       {
         q: "Will I be able to edit the site myself?",
-        a: "Yes, we build using user-friendly builders or native editors and provide training on how to make updates.",
+        a: "Yes, I build using user-friendly builders like Elementor Pro or Shopify's native editor and provide training on how to make updates.",
       },
       {
         q: "Do you provide hosting?",
-        a: "Shopify includes hosting. For WordPress, we can recommend premium hosts or set it up on your preferred provider.",
+        a: "Shopify includes hosting. For WordPress, I can recommend reliable hosts or set it up and migrate DNS/SSL on your preferred provider.",
       },
     ],
   },
@@ -509,8 +509,8 @@ export const services: Service[] = [
     category: "Operations",
     icon: ClipboardList,
     description:
-      "Streamlining your agency's delivery process, managing remote teams, and creating clear SOPs to ensure consistent results.",
-    startingPrice: "$1,200",
+      "Streamlining your team's delivery process, managing remote workflows, and creating clear SOPs to ensure consistent results.",
+    startingPrice: "Custom Scope",
     deliveryTime: "14",
     heroFeatures: [
       "Task Management Setup (ClickUp/Asana)",
@@ -587,15 +587,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "What tools do you work with?",
-        a: "We primarily build in ClickUp, Asana, Monday.com, and Notion.",
+        a: "I primarily build in ClickUp, Asana, Monday.com, and Notion.",
       },
       {
         q: "Can you manage our team ongoing?",
-        a: "Yes, we offer Fractional Project Management services on a monthly retainer.",
+        a: "Yes, I offer dedicated remote Marketing Operations & Project Management on a monthly retainer or embedded role.",
       },
       {
         q: "How do you create SOPs if you don't know our business?",
-        a: "We conduct structured interviews and screen-recording sessions with your experts to extract the process, then we format and document it professionally.",
+        a: "I conduct structured interviews and screen-recording sessions with your team to extract the process, then format and document it clearly.",
       },
     ],
   },
