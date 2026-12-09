@@ -110,7 +110,6 @@ const jsonLd = {
         addressLocality: "Bogra",
         addressCountry: "BD",
       },
-      priceRange: "$$$",
       areaServed: ["United States", "United Kingdom", "Australia", "Worldwide"],
     },
     {

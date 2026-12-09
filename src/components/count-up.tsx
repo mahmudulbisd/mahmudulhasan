@@ -19,7 +19,11 @@ export function CountUp({
   duration?: number;
   className?: string;
 }) {
-  const [display, setDisplay] = useState(0);
+  // Start at the final value so server-rendered HTML (and crawlers with
+  // JS disabled) already show the real stat, e.g. 200+ / 100%, instead of 0.
+  // On the client the animation resets to 0 and counts up when scrolled
+  // into view.
+  const [display, setDisplay] = useState(value);
   const ref = useRef<HTMLSpanElement>(null);
   const started = useRef(false);
 
@@ -30,6 +34,7 @@ export function CountUp({
       ([entry]) => {
         if (entry.isIntersecting && !started.current) {
           started.current = true;
+          setDisplay(0);
           const start = performance.now();
           const tick = (now: number) => {
             const t = Math.min((now - start) / duration, 1);
