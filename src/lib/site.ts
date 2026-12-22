@@ -2,21 +2,23 @@ export const siteConfig = {
   name: "Mahmudul Hasan",
   firstName: "MAHMUDUL",
   lastName: ".H",
-  tagline: "Marketing Operations & Growth Specialist",
+  tagline: "Head of Marketing — Strategy, Channels & Growth",
   description:
-    "Marketing Operations & Growth Specialist with 7+ years of experience managing GoHighLevel CRM automation (30+ systems), Meta & Google Ads, GA4/GTM/CAPI tracking, and Shopify/WordPress funnels for 200+ global clients across the US, UK, and Australia.",
+    "Head of Marketing profile: 7+ years running marketing operations for a US agency — strategy, paid media, CRM automation (30+ GoHighLevel systems), GA4/GTM/CAPI tracking and AI workflows for 200+ clients across the US, UK, Australia and GCC.",
   url: "https://www.mahmudulhasan.site",
   email: "mahmudul.bisd@gmail.com",
   phone: "+880 1735993166",
   whatsapp: "https://wa.me/+8801735993166",
-  location: "Bogra, Bangladesh",
+  location: "Bogura, Bangladesh",
   bookingUrl:
     "https://link.mahmudulhasan.site/widget/booking/kN5UNPMnHRyaVheY5y5F",
   analyticsId: "G-L2RCTXMK5C",
   googleSiteVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
   keywords: [
     "Mahmudul Hasan",
-    "Marketing Operations Specialist",
+    "Head of Marketing",
+    "Marketing Strategy & Budget Planning",
+    "B2B Agency Growth US GCC",
     "Growth Specialist",
     "GoHighLevel CRM Specialist",
     "Meta Ads & CAPI",
@@ -27,8 +29,7 @@ export const siteConfig = {
     "Microsoft 365 Migrations",
     "Remote Marketing Operations",
   ],
-  avatar:
-    "https://res.cloudinary.com/dhrw2imoh/image/upload/v1739885761/Mahmud_Linkedin_3000_x_3000_px_bthces.png",
+  avatar: "/mahmudul-hasan-headshot.jpg",
   socials: [
     { label: "Facebook", href: "https://www.facebook.com/mahmudulbisd/" },
     { label: "LinkedIn", href: "https://linkedin.com/in/mahmudulbisd" },
@@ -53,9 +54,9 @@ export const siteConfig = {
   nav: [
     { name: "Home", href: "/" },
     { name: "Services", href: "/#services" },
-    { name: "About", href: "/#about" },
+    { name: "About", href: "/about" },
     { name: "Portfolio", href: "/portfolio" },
     { name: "Blog", href: "/blog" },
-    { name: "Contact", href: "/#contact" },
+    { name: "Contact", href: "/contact" },
   ],
 };

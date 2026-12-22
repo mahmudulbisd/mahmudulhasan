@@ -5,6 +5,8 @@ import {
   Megaphone,
   ShoppingBag,
   ClipboardList,
+  Target,
+  Search,
   type LucideIcon,
 } from "lucide-react";
 
@@ -23,6 +25,98 @@ export interface Service {
 }
 
 export const services: Service[] = [
+  {
+    slug: "marketing-strategy-budget-planning",
+    title: "Marketing Strategy & Budget Planning",
+    category: "Strategy & Leadership",
+    icon: Target,
+    description:
+      "Quarterly marketing strategy for B2B services: positioning, channel mix and budget allocation managed against cost per qualified conversation and pipeline quality.",
+    startingPrice: "Leadership Scope",
+    deliveryTime: "Quarterly",
+    heroFeatures: [
+      "Positioning, ICP & Offer Definition",
+      "Quarterly Channel & Budget Plan",
+      "Paid, Outbound & Content Mix",
+      "CPL & Pipeline Reporting",
+      "Founder-Level KPI Reviews",
+    ],
+    fullScope: [
+      {
+        title: "Strategy",
+        features: ["Market & competitor audit", "ICP and offer positioning", "Funnel and message architecture", "Quarterly growth roadmap"],
+      },
+      {
+        title: "Budget Management",
+        features: ["Channel budget allocation", "CPL targets by channel", "Weekly spend vs. pipeline review", "Scale / pause decisions with data"],
+      },
+      {
+        title: "Execution Oversight",
+        features: ["Campaign briefs and QA", "Creative testing direction", "Landing page and offer iteration", "CRM follow-up accountability"],
+      },
+      {
+        title: "Reporting",
+        features: ["GA4/GTM/CAPI attribution", "Pipeline-stage reporting", "Monthly leadership summary", "Next-quarter recommendations"],
+      },
+    ],
+    process: [
+      { step: "01", title: "Audit", desc: "Review offer, funnel, ad accounts, CRM and tracking to find leaks." },
+      { step: "02", title: "Strategy", desc: "Define ICP, positioning, channel mix and quarterly targets." },
+      { step: "03", title: "Budget Plan", desc: "Allocate budget by expected CPL and pipeline quality." },
+      { step: "04", title: "Launch & Manage", desc: "Run channels with weekly optimisation and reporting." },
+      { step: "05", title: "Review & Scale", desc: "Double down on what produces qualified pipeline; cut the rest." },
+    ],
+    faqs: [
+      { q: "What budget sizes have you managed?", a: "Stated plainly: my largest monthly budget managed is ~$500. My strength is measurement, funnel discipline and cost-per-conversation control, which scales with budget." },
+      { q: "Which markets do you focus on?", a: "B2B services and agencies selling into the US, UK, Australia and GCC markets." },
+    ],
+  },
+  {
+    slug: "seo-content-strategy",
+    title: "SEO & Content Strategy",
+    category: "Organic Growth",
+    icon: Search,
+    description:
+      "Search and content systems for B2B services: keyword strategy with Ahrefs/Semrush, content calendars and pages built to rank and convert.",
+    startingPrice: "Leadership Scope",
+    deliveryTime: "Monthly",
+    heroFeatures: [
+      "Keyword & Competitor Research (Ahrefs/Semrush)",
+      "Content Calendar & Briefs",
+      "Service & Landing Page SEO",
+      "Technical SEO Fundamentals",
+      "Search Console Reporting",
+    ],
+    fullScope: [
+      {
+        title: "Research",
+        features: ["Keyword mapping by intent", "Competitor content gaps", "Service-page opportunities", "Local and niche terms"],
+      },
+      {
+        title: "Content System",
+        features: ["Monthly content calendar", "Writer briefs and outlines", "Internal linking plan", "Content refresh cycles"],
+      },
+      {
+        title: "On-Page & Technical",
+        features: ["Titles, headings and schema basics", "Site structure and crawlability", "Core Web Vitals awareness", "Analytics and Search Console setup"],
+      },
+      {
+        title: "Reporting",
+        features: ["Rankings and impressions tracking", "Organic leads attribution", "Content performance review", "Next-month priorities"],
+      },
+    ],
+    process: [
+      { step: "01", title: "Audit", desc: "Review current rankings, content and technical basics." },
+      { step: "02", title: "Keyword Strategy", desc: "Map high-intent terms to services and offers." },
+      { step: "03", title: "Calendar", desc: "Plan briefs, pages and publishing cadence." },
+      { step: "04", title: "Publish & Optimise", desc: "Ship content with on-page and internal-linking standards." },
+      { step: "05", title: "Measure", desc: "Track rankings, traffic quality and organic pipeline." },
+    ],
+    faqs: [
+      { q: "How fast does SEO show results?", a: "SEO compounds over months. I pair it with paid and outbound channels so pipeline does not wait on rankings." },
+      { q: "Which tools do you use?", a: "Ahrefs, Semrush, Google Search Console and GA4." },
+    ],
+  },
   {
     slug: "gohighlevel-setup",
     title: "GoHighLevel & CRM Setup",
@@ -115,7 +209,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you provide ongoing support?",
-        a: "I include 30 days of post-launch support, and flexible monthly retainers are available.",
+        a: "I include 30 days of post-launch support, and ongoing support can be scoped as part of a leadership role.",
       },
     ],
   },
@@ -591,7 +685,7 @@ export const services: Service[] = [
       },
       {
         q: "Can you manage our team ongoing?",
-        a: "Yes, I offer dedicated remote Marketing Operations & Project Management on a monthly retainer or embedded role.",
+        a: "Yes, I offer dedicated remote Marketing Operations & Project Management as an embedded leadership role.",
       },
       {
         q: "How do you create SOPs if you don't know our business?",

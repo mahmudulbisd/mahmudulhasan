@@ -113,10 +113,11 @@ export const caseStudies: CaseStudy[] = [
     industry: "E-Commerce & FMCG",
     tag: "Meta Ads + Funnel",
     image: "/FMCG_Campaign_Performance_Case_Study.png",
-    challenge: "Needed predictable inbound inquiries at minimal acquisition cost.",
+    challenge:
+      "Nov 2026: an organic food/spice combo offer needed predictable WhatsApp inquiries at minimal acquisition cost.",
     solution:
-      "Structured 7 ad sets & A/B tested 29 creative hooks/video variations.",
-    result: "433 qualified conversations at $0.12 CPL",
+      "WhatsApp messaging objective across 7 ad sets and 29 ads, tracked end to end with Meta Pixel, server-side CAPI and GA4. Scope, stated plainly: largest monthly budget managed is ~$500 — the strength here is measurement, funnel and cost-per-conversation discipline.",
+    result: "433 qualified conversations at $0.12 each on $50.71 spend",
   },
   {
     title: "30+ GoHighLevel CRM & Shopify Systems",
@@ -129,6 +130,17 @@ export const caseStudies: CaseStudy[] = [
     solution:
       "Deployed GHL pipelines, Zapier/n8n automations, CAPI tracking & Shopify CRO.",
     result: "100% Upwork JSS & 5.0★ repeat client builds",
+  },
+  {
+    title: "B2B Outbound & Agency White-Label Outreach",
+    industry: "B2B Services & Agencies",
+    tag: "Outbound Email + GHL Workflows",
+    image: "",
+    challenge:
+      "B2B pipeline without paid spend: reaching Australian restaurants and US agencies with deliverable, compliant outbound.",
+    solution:
+      "MX-verified contact lists, segmented GoHighLevel email workflows with staged follow-ups, and reply handling routed into CRM pipelines.",
+    result: "Repeatable outbound system for agency white-label offers",
   },
 ];
 
