@@ -10,7 +10,8 @@ export function BootSplash() {
     // Respect reduced-motion: skip the boot animation + audio entirely.
     const reduced =
       typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      (window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+        window.matchMedia("(max-width: 767px)").matches);
     if (reduced) {
       setPhase("hidden");
       return;

@@ -24,22 +24,22 @@ const socialIcons: Record<string, typeof Globe> = {
 
 export function Footer() {
   const services = [
-    "GoHighLevel Setup",
+    "Marketing Strategy & Budget Planning",
+    "SEO & Content Strategy",
+    "GoHighLevel & CRM",
+    "Paid Media & Lead Gen",
     "AI Automation",
-    "Funnel Design",
-    "Facebook Ads",
-    "Shopify/WordPress",
-    "Project Management",
+    "Funnels & Landing Pages",
   ];
 
   const quickLinks = [
     { name: "Home", href: "/" },
-    { name: "About", href: "/#about" },
+    { name: "About", href: "/about" },
     { name: "Services", href: "/services" },
     { name: "Portfolio", href: "/#portfolio" },
-    { name: "Engagement", href: "/#packages" },
+    { name: "How I Lead", href: "/#packages" },
     { name: "Blog", href: "/blog" },
-    { name: "Contact", href: "/#contact" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -60,9 +60,9 @@ export function Footer() {
               <WalleRobot className="w-full h-full animate-float-slow drop-shadow-[0_0_18px_rgba(56,189,248,0.25)]" />
             </div>
             <p className="text-sm leading-relaxed">
-              Marketing Operations &amp; Growth Specialist — GoHighLevel CRM,
-              Meta &amp; Google Ads, Shopify &amp; WordPress. Available for
-              remote teams and retainers.
+              Head of Marketing profile — strategy, channels and growth
+              leadership for B2B agencies across the US, GCC and global
+              markets.
             </p>
             <div className="flex flex-wrap gap-3">
               {siteConfig.socials.map((social) => {
@@ -87,7 +87,7 @@ export function Footer() {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-accent" />
               </span>
               <span className="text-xs font-medium text-foreground">
-                Available for new projects
+                Open to Head of Marketing roles
               </span>
             </div>
           </div>
@@ -177,7 +177,14 @@ export function Footer() {
             </a>
             <div className="flex items-center gap-3">
               <CalendarDays size={20} className="text-accent shrink-0" />
-              <span>Book a free 30-min call</span>
+              <a
+              href="https://linkedin.com/in/mahmudulbisd"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              linkedin.com/in/mahmudulbisd
+            </a>
             </div>
             <div className="flex items-center gap-3">
               <Clock size={20} className="text-accent shrink-0" />
@@ -191,10 +198,10 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-2">
           <p>© {new Date().getFullYear()} Mahmudul Hasan. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </a>
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/terms" className="hover:text-white transition-colors">
               Terms of Service
             </a>
           </div>
