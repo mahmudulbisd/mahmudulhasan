@@ -21,7 +21,7 @@ export async function generateMetadata({
   const image = cs.image || siteConfig.avatar;
 
   return {
-    title: `${cs.title} — Case Study | ${siteConfig.name}`,
+    title: `${cs.title} — Case Study`,
     description: desc,
     alternates: {
       canonical: pageUrl,
