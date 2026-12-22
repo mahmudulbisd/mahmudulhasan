@@ -8,7 +8,6 @@ import { CaseStudiesSection } from "@/components/home/case-studies-section";
 import { PackagesSection } from "@/components/home/packages-section";
 import { TestimonialsSection } from "@/components/home/testimonials-section";
 import { Process } from "@/components/home/process";
-import { BlogSection } from "@/components/home/blog-section";
 import { CtaSection } from "@/components/home/cta-section";
 
 export default function Home() {
@@ -34,7 +33,6 @@ export default function Home() {
       </div>
       <TestimonialsSection />
       <Process />
-      <BlogSection />
       <div id="contact">
         <CtaSection />
       </div>

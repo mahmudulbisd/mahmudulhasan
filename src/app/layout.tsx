@@ -107,10 +107,10 @@ const jsonLd = {
       email: siteConfig.email,
       address: {
         "@type": "PostalAddress",
-        addressLocality: "Bogra",
+        addressLocality: "Bogura",
         addressCountry: "BD",
       },
-      areaServed: ["United States", "United Kingdom", "Australia", "Worldwide"],
+      areaServed: ["United States", "United Kingdom", "Australia", "GCC", "Worldwide"],
     },
     {
       "@type": "WebSite",
