@@ -33,7 +33,7 @@ export async function generateMetadata({
   const image = item.featuredImage?.url || siteConfig.avatar;
 
   return {
-    title: `${item.title} — Portfolio | ${siteConfig.name}`,
+    title: `${item.title} — Portfolio`,
     description: item.excerpt,
     alternates: {
       canonical: pageUrl,
