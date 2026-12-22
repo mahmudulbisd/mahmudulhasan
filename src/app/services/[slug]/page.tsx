@@ -22,7 +22,7 @@ export async function generateMetadata({
   if (!service) return {};
   const pageUrl = `${siteConfig.url}/services/${slug}`;
   return {
-    title: `${service.title} — ${siteConfig.name}`,
+    title: service.title,
     description: service.description,
     alternates: {
       canonical: pageUrl,
