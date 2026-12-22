@@ -22,7 +22,7 @@ export function CaseStudiesSection() {
               </h2>
             </div>
             <a
-              href="#contact"
+              href="/case-studies"
               className="text-accent font-bold uppercase text-xs tracking-widest border-b-2 border-accent/30 hover:border-accent transition-all pb-1 cursor-pointer w-fit"
             >
               All Projects
@@ -30,7 +30,7 @@ export function CaseStudiesSection() {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
           {caseStudies.map((cs, i) => (
             <Reveal key={cs.title} delay={i * 120}>
               <a
@@ -53,7 +53,7 @@ export function CaseStudiesSection() {
                       {cs.industry}
                     </span>
                     <div className="flex items-center gap-2 text-white font-bold text-xs uppercase tracking-widest translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
-                      <span>Discuss Similar Project</span>
+                      <span>View Case Studies</span>
                       <ArrowRight
                         size={16}
                         className="group-hover:translate-x-1 transition-transform"

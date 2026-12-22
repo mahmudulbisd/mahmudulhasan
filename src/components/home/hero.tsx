@@ -1,6 +1,5 @@
-import { ArrowRight, CalendarDays, Zap } from "lucide-react";
+import { ArrowRight, Download, Zap } from "lucide-react";
 import { siteConfig } from "@/lib/site";
-import { BookingButton } from "@/components/booking-button";
 import { Typewriter } from "@/components/typewriter";
 import { WalleMascot } from "@/components/walle-mascot";
 import { PlantInBoot } from "@/components/plant-in-boot";
@@ -22,33 +21,37 @@ export function Hero() {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-accent" />
               </span>
               <span>
-                Available for Remote Roles &amp; Growth Projects · US / UK / Global
+                Head of Marketing · B2B Growth · US / GCC / Global
               </span>
             </div>
 
             <h1 className="text-[clamp(2.4rem,6vw,3.6rem)] font-extrabold text-foreground leading-[1.12] mb-6 tracking-tight font-display">
-              Paid Traffic,
+              Marketing Strategy,
               <br />
-              <span className="text-gradient">Web Funnels &amp;</span>
+              <span className="text-gradient">Channels &amp; Growth</span>
               <br />
-              CRM Automation
+              Leadership
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-muted mb-9 max-w-xl mx-auto lg:mx-0 leading-relaxed min-h-[5.5rem]">
-              <Typewriter text="Marketing Operations & Growth Specialist · GoHighLevel CRM · Meta & Google Ads · Shopify & WordPress — 7+ years helping US, UK & global teams turn traffic into booked revenue." />
+              <Typewriter text="Head of Marketing profile — 7+ years running marketing operations for a US agency: strategy, paid media, CRM automation, tracking and AI workflows that turn traffic into qualified pipeline." />
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
-              <BookingButton className="w-full sm:w-auto rounded-xl font-semibold shadow-xl shadow-primary/25 transition-all hover:scale-[1.03] px-7 py-3.5 text-[15px] gap-2">
-                <CalendarDays size={18} />
-                Book a Free Call
-              </BookingButton>
               <a
                 href="#portfolio"
+                className="w-full sm:w-auto bg-gradient-to-r from-primary to-primary-dark text-white rounded-xl font-semibold shadow-xl shadow-primary/25 transition-all hover:scale-[1.03] px-7 py-3.5 text-[15px] flex items-center justify-center gap-2"
+              >
+                View Case Studies
+                <ArrowRight size={18} />
+              </a>
+              <a
+                href="/mahmudul-hasan-cv.pdf"
+                download
                 className="w-full sm:w-auto bg-transparent border-[1.5px] border-accent/70 text-accent hover:bg-accent/10 rounded-xl font-semibold transition-all hover:scale-[1.03] px-7 py-3.5 text-[15px] flex items-center justify-center gap-2"
               >
-                View My Work
-                <ArrowRight size={18} />
+                <Download size={18} />
+                Download CV
               </a>
             </div>
 
@@ -70,9 +73,9 @@ export function Hero() {
                 <Image
                   src={siteConfig.avatar}
                   alt={`${siteConfig.name} — ${siteConfig.tagline}`}
-                  width={1200}
-                  height={1200}
-                  className="w-full h-full object-cover aspect-square"
+                  width={1600}
+                  height={1600}
+                  className="w-full h-full object-cover object-top aspect-square"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
@@ -85,7 +88,7 @@ export function Hero() {
                       200+ Clients
                     </p>
                     <p className="text-[10px] font-semibold text-background/60 uppercase tracking-wider mt-1">
-                      US · UK · Australia
+                      US · UK · GCC
                     </p>
                   </div>
                 </div>

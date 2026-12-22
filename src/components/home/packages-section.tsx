@@ -4,45 +4,45 @@ import { Reveal } from "@/components/reveal";
 
 const engagements = [
   {
-    name: "Dedicated Remote Role",
-    badge: "Full-Time / Part-Time",
+    name: "Marketing Strategy & Quarterly Planning",
+    badge: "Strategy",
     description:
-      "US/UK Timezone Overlap — End-to-end Marketing Ops, GoHighLevel, Paid Ads & Web Execution",
+      "Positioning, ICP and offer definition translated into a quarterly channel plan with clear pipeline targets.",
     features: [
-      "Full-time or part-time embedded team member",
-      "GoHighLevel CRM, funnels & workflow administration",
-      "Meta Ads, Google Ads, GA4/GTM & CAPI management",
-      "WordPress, Shopify & Microsoft 365 operations",
+      "Market, competitor and funnel audit",
+      "Quarterly growth plan with channel priorities",
+      "Offer and landing-page strategy for B2B services",
+      "Weekly reporting against agreed KPIs",
     ],
-    cta: "Discuss Remote Role",
+    cta: "Discuss the Role",
     popular: false,
   },
   {
-    name: "Monthly Growth & GHL Retainer",
-    badge: "Flexible Monthly Support",
+    name: "Channel & Budget Management",
+    badge: "Channels & Budget",
     description:
-      "Ongoing CRM Automation, Campaign Optimization, Tracking & Reporting",
+      "Paid, outbound and content channels managed as one budget — spend follows cost per qualified conversation.",
     features: [
-      "Continuous GoHighLevel pipeline & snapshot updates",
-      "Weekly Meta & Google Ads creative testing & scaling",
-      "GA4, GTM & server-side CAPI attribution audits",
-      "Priority Slack/ClickUp communication & reporting",
+      "Meta, Google and LinkedIn Ads management",
+      "B2B outbound email and white-label agency outreach",
+      "SEO and content calendar ownership",
+      "Budget allocation by CPL and pipeline quality",
     ],
-    cta: "Book Retainer Call",
+    cta: "Discuss the Role",
     popular: true,
   },
   {
-    name: "Focused Project Sprints",
-    badge: "Scoped Deliverables",
+    name: "Team, Tracking & Reporting",
+    badge: "Operations",
     description:
-      "GoHighLevel Sub-Account Setup, Shopify Store CRO, WordPress & M365 Migrations",
+      "The measurement layer founders can trust: GA4/GTM/CAPI attribution, CRM pipelines and CPL reporting.",
     features: [
-      "GoHighLevel CRM & automation sub-account builds",
-      "WordPress (Elementor Pro) & Shopify CRO sprints",
-      "Zapier, Make & n8n cross-platform integrations",
-      "DNS, SSL, cPanel/Plesk & Microsoft 365 migrations",
+      "GA4, GTM and server-side CAPI attribution",
+      "GoHighLevel CRM pipelines and automation",
+      "SOPs, team training and handover systems",
+      "CPL and pipeline reporting to leadership",
     ],
-    cta: "Scope a Project",
+    cta: "Discuss the Role",
     popular: false,
   },
 ];
@@ -54,15 +54,14 @@ export function PackagesSection() {
         <Reveal>
           <div className="text-center mb-12 md:mb-16">
             <div className="inline-block px-4 py-1.5 bg-primary/10 text-primary-hover font-bold text-xs uppercase tracking-widest rounded-full mb-4 border border-primary/30">
-              Engagement Models
+              How I Lead
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-foreground tracking-tight mb-4 font-display">
-              Ways We Can <span className="text-gradient">Work Together</span>
+              How I <span className="text-gradient">Lead Marketing</span>
             </h2>
             <p className="text-muted text-lg max-w-2xl mx-auto">
-              Whether you&apos;re hiring a remote Marketing Ops specialist or
-              scoping a focused CRM, ads, or web sprint — here&apos;s how I
-              plug into your team.
+              Strategy first, channels second, measurement always — the
+              operating system I bring to a Head of Marketing seat.
             </p>
           </div>
         </Reveal>
@@ -79,7 +78,7 @@ export function PackagesSection() {
               >
                 {pkg.popular && (
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-primary to-primary-dark text-white px-6 py-1.5 rounded-full text-xs font-bold shadow-md whitespace-nowrap">
-                    Most Popular
+                    Core Strength
                   </div>
                 )}
                 <div className="mb-6">

@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
 
 const assurances = [
   "No commitment required",
-  "Free 30-minute strategy session",
+  "CV available for download on this site",
   "Response within 24 hours",
 ];
 
@@ -21,12 +21,11 @@ export function CtaSection() {
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
               <div className="text-center lg:text-left">
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-8 leading-tight font-display">
-                  Ready to Streamline Your Growth &amp; CRM Ops?
+                  Hiring a Head of Marketing?
                 </h2>
                 <p className="text-white/85 text-lg md:text-xl font-normal mb-10 max-w-2xl mx-auto lg:mx-0">
-                  Whether you&apos;re hiring for a remote Marketing Operations
-                  role or planning a GoHighLevel, paid ads, or web sprint —
-                  book a free call or send a message and I&apos;ll reply within
+                  If you are hiring a Head of Marketing for a B2B agency or
+                  growth team, send a message or book a call — I reply within
                   24 hours.
                 </p>
                 <div className="flex flex-col items-center justify-center gap-4">

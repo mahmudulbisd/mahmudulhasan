@@ -15,9 +15,8 @@ export function ExperienceSection() {
               <span className="text-gradient">Scaling</span>
             </h2>
             <p className="text-muted font-normal max-w-2xl mx-auto">
-              10+ years spanning territory sales and BRAC outreach to
-              full-funnel paid media, Shopify/WordPress, and US remote CRM
-              operations.
+              7+ years of US remote marketing operations; 10+ years total
+              including FMCG sales and field marketing.
             </p>
           </div>
         </Reveal>

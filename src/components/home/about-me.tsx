@@ -21,11 +21,11 @@ export function AboutMe() {
 
               <div className="space-y-5 text-muted leading-relaxed text-base md:text-lg">
                 <p>
-                  I&apos;m Mahmudul Hasan — a Marketing Operations &amp; Growth
-                  Specialist with 7+ years of experience managing GoHighLevel
-                  CRM automation (30+ systems), Meta &amp; Google Ads,
-                  GA4/GTM/CAPI tracking, and Shopify/WordPress funnels for 200+
-                  clients across the US, UK, and Australia.
+                  I&apos;m Mahmudul Hasan — a Head of Marketing profile with 7+
+                  years running marketing operations for a US agency: strategy,
+                  paid media, GoHighLevel CRM automation (30+ systems),
+                  GA4/GTM/CAPI tracking and AI workflows for 200+ clients
+                  across the US, UK, Australia and GCC.
                 </p>
                 <p>
                   My background spans territory sales, BRAC outreach,
@@ -48,8 +48,7 @@ export function AboutMe() {
               <div className="mt-8 flex items-center gap-3 text-sm text-foreground">
                 <BadgeCheck size={20} className="text-accent shrink-0" />
                 <span>
-                  Available for remote roles, retainers &amp; focused growth
-                  sprints
+                  Open to Head of Marketing roles with B2B agencies and growth teams
                 </span>
               </div>
             </div>
@@ -63,7 +62,7 @@ export function AboutMe() {
                   alt={`${siteConfig.name} — ${siteConfig.tagline}`}
                   width={800}
                   height={800}
-                  className="w-full h-full object-cover aspect-[4/3] lg:aspect-[5/4]"
+                  className="w-full h-full object-cover object-top aspect-[4/3] lg:aspect-[5/4]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 bg-foreground/95 text-background backdrop-blur rounded-xl px-5 py-3.5">
